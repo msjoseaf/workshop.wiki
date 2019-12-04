@@ -101,7 +101,39 @@ In this lab, is to connect the 2 newly created networks via peering.
 1. In the Virtual network Peerings blade close the peering properties by select X in the top corner
 1. Close all open blade
 
+> ### Network Security Groups
+Organizations have various methods that they use to secure IT resources, Azure provides a number of capabilities like Network Security Groups (NSGs).  NSGs can be used to create firewall rules on subnets, virtual machines, and resource groups.
+**Purpose of lab**
+In this lab, you will configure NSG policies to allow port 80 inbound to your virtual machines.
+**Estimated time: 30 minutes**
+1. In the Azure Portal select More services > from the menu on the left
+1. CREAR EL NETWORK SECURITY GROUP previo a este paso.
+1. In the browse menu select Network Security Groups.
+1. In the Network Security Group blade select StudentWXA-nsg (where X is your student number).
+1. In the Settings blade select Inbound security rules.
+1. In the Inbound security rules blade select Add from the top of the blade.
+“Source” use drop down list and select Any.
+ “Destination port ranges” 80.
+ “Protocol” TCP.`
+“Action”  select “Allow”
+in the “Name” field write AllowTCP
 
+7. Insertar Imagen
+1. In the Inbound security rules blade validate the new rule has been created.
+1. Close the Inbound security rules blade selecting the X in the top right.
+1. Close the Settings blade selecting the X in the top right.
+1. SE DEBE DE CREAR OTRO SECURITY GROUP “B”
+1. In the Network Security Group blade select StudentWXB-nsg (where X is your student number).
+1. In the Settings blade select Inbound security rules.
+1. In the Inbound security rules blade select Add from the top of the blade.
+
+ “Source” use drop down list and select Any.
+ “Destination port ranges” 80.
+ “Protocol” TCP.
+“Action”  select “Allow” 
+in the “Name” field write AllowTCP 
+
+15.	close all the blades
 
 
 
